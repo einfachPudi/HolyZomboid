@@ -21,7 +21,7 @@ If you have questions about the use of the brand, contact HOLY directly.
 
 ## Shake sound
 
-`42/media/sound/HolyShake.ogg` was made by the mod author and is not a HOLY asset. You may use it freely, also in other projects.
+`42/media/sound/HolyShake.ogg` was made by the mod author. You may use it freely, also in other projects.
 
 ## Project Zomboid
 
