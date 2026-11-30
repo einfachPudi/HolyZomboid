@@ -1,0 +1,33 @@
+module Base
+{
+    model HolyShaker
+    {
+        mesh = WorldItems/HolyShaker,
+        texture = WorldItems/HolyShaker,
+        scale = 0.4,
+        attachment Bip01_Prop1
+        {
+            offset = 0.0296 -0.0095 -0.0088,
+            rotate = -2.7408 26.4308 33.5362,
+        }
+        attachment Bip01_Prop2
+        {
+            offset = 0.0038 -0.0087 0.0043,
+            rotate = -0.6276 -24.7235 3.8283,
+            scale = 0.8247,
+        }
+    }
+
+    model HolyPowder_Ground
+    {
+        mesh = WorldItems/HolyPowder,
+        texture = WorldItems/HolyPowder,
+        scale = 0.4,
+        attachment Bip01_Prop2
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 3.6741 -0.0853 -3.1625,
+            scale = 0.825,
+        }
+    }
+}

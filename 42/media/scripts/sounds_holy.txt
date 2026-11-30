@@ -1,0 +1,12 @@
+module Base
+{
+    sound HolyMod_Shake
+    {
+        category = Player,
+        clip
+        {
+            file = media/sound/HolyShake.ogg,
+            distanceMax = 10,
+        }
+    }
+}

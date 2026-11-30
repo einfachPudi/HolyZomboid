@@ -1,0 +1,37 @@
+module HolyMod
+{
+    item HolyShaker
+    {
+        DisplayCategory = Household,
+        ItemType = base:normal,
+        Weight = 0.3,
+        Icon = HolyShaker,
+        IconFluidMask = HolyShaker_Mask,
+        EatType = Bourbon,
+        StaticModel = HolyShaker,
+        WorldStaticModel = HolyShaker,
+        FillFromDispenserSound = GetWaterFromDispenser,
+        FillFromLakeSound = GetWaterFromLakeSmall,
+        FillFromTapSound = GetWaterFromTap,
+        FillFromToiletSound = GetWaterFromToilet,
+        component FluidContainer
+        {
+            ContainerName = HolyShaker,
+            Capacity = 0.5,
+            CustomDrinkSound = DrinkingFromBottlePlastic,
+        }
+    }
+
+    item HolyPowder
+    {
+        DisplayCategory = Food,
+        ItemType = base:drainable,
+        UseDelta = 0.1,
+        UseWhileEquipped = false,
+        Weight = 0.5,
+        Icon = HolyPowder,
+        StaticModel = HolyPowder_Ground,
+        WorldStaticModel = HolyPowder_Ground,
+        CantEat = true,
+    }
+}

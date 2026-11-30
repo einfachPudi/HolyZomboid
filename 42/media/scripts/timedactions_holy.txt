@@ -1,0 +1,11 @@
+module Base
+{
+    timedAction HolyMod_Shake
+    {
+        metabolics = StandingAtRest,
+        actionAnim = MixFluids,
+        sound = HolyMod_Shake,
+        prop1 = Base.HolyPowder_Ground,
+        prop2 = Base.HolyShaker,
+    }
+}

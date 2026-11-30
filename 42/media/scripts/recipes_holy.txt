@@ -1,0 +1,20 @@
+module HolyMod
+{
+    craftRecipe MixHoly
+    {
+        timedAction = HolyMod_Shake,
+        time = 45,
+        Tags = InHandCraft;Cooking;CanBeDoneInDark,
+        category = Cooking,
+        OnCreate = HolyMod_OnCreate.mixHoly,
+        inputs
+        {
+            item 1 [HolyMod.HolyShaker] mode:keep,
+            -fluid 0.5 [Water],
+            item 1 [HolyMod.HolyPowder],
+        }
+        outputs
+        {
+        }
+    }
+}
