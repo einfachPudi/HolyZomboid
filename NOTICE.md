@@ -1,6 +1,6 @@
 # Notice: HOLY Brand Assets
 
-This mod is a **commissioned work for HOLY**.
+This mod is a **commissioned work for creator 'derHauge' (https://www.twitch.tv/derhauge) with explicit permission by HOLY**
 
 The name "HOLY", the HOLY logo, the product names and all HOLY brand graphics in this repository are trademarks and property of HOLY. They are used with HOLY's permission. The graphics were provided officially by HOLY for this mod.
 
