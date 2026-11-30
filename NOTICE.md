@@ -18,3 +18,11 @@ The permission covers this mod only. It does **not** extend to forks, derivative
 You may **not** reuse, modify or redistribute the HOLY brand assets listed above outside of this mod without HOLY's own written permission. This applies whatever license may apply to the mod's code.
 
 If you have questions about the use of the brand, contact HOLY directly.
+
+## Shake sound
+
+`42/media/sound/HolyShake.ogg` was made by the mod author and is not a HOLY asset. You may use it freely, also in other projects.
+
+## Project Zomboid
+
+All other sounds, such as filling or drinking, are Project Zomboid game sounds. The mod only references them by name and does not include them. Project Zomboid is a game by The Indie Stone.

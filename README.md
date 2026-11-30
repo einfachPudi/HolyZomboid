@@ -21,10 +21,14 @@ A Project Zomboid (Build 42) mod that adds HOLY drink powder and the HOLY shaker
 
 The loot tables are defined in [`42/media/lua/server/Items/HolyMod_Distributions.lua`](42/media/lua/server/Items/HolyMod_Distributions.lua).
 
-## Installation
+## Manual installation
+
+The mod will be available on the Steam Workshop soon. Until then:
 
 Copy the repository folder into your Project Zomboid mods folder (`~/Zomboid/mods/`). Then enable **Holy Mod** in the mod list.
 
 ## Brand notice
 
-This mod is a commissioned work. All HOLY brand assets (name, logo, textures, models, poster) belong to HOLY and are used with permission. You may not reuse them outside this mod. Details are in [NOTICE.md](NOTICE.md).
+This mod is a commissioned work. All HOLY brand assets (name, logo, textures, models, poster) belong to HOLY and are used with permission. You may not reuse them outside this mod.
+
+The shake sound (`HolyShake.ogg`) was made by the mod author and is free to use. Details are in [NOTICE.md](NOTICE.md).
