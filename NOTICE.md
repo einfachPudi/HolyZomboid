@@ -1,0 +1,20 @@
+# Notice: HOLY Brand Assets
+
+This mod is a **commissioned work for HOLY**.
+
+The name "HOLY", the HOLY logo, the product names and all HOLY brand graphics in this repository are trademarks and property of HOLY. They are used with HOLY's permission. The graphics were provided officially by HOLY for this mod.
+
+## Brand assets in this repository
+
+- `42/poster.png`
+- `42/media/textures/` (all item and world textures)
+- `42/media/models_X/` (3D models in HOLY product design)
+- The names "HOLY" and "Holy" in item names, translations and descriptions
+
+## Use by third parties
+
+The permission covers this mod only. It does **not** extend to forks, derivatives or any other project.
+
+You may **not** reuse, modify or redistribute the HOLY brand assets listed above outside of this mod without HOLY's own written permission. This applies whatever license may apply to the mod's code.
+
+If you have questions about the use of the brand, contact HOLY directly.
