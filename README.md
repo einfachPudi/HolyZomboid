@@ -27,7 +27,7 @@ The loot tables are defined in [`42/media/lua/server/Items/EndstationHolyDrinks_
 
 ## Installation
 
-**Steam Workshop:** subscribe to **HOLY Drinks** in the Project Zomboid Workshop. Then enable it in the mod list.
+**Steam Workshop:** subscribe to [HOLY Drinks](https://steamcommunity.com/sharedfiles/filedetails/?id=3852818819). Then enable it in the mod list.
 
 **Manual:** copy the folders `42/` and `common/` into `~/Zomboid/mods/EndstationHolyDrinks/`. Then enable **HOLY Drinks** in the mod list.
 

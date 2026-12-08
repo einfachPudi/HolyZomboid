@@ -1,4 +1,5 @@
 version=1
+id=3852818819
 title=HOLY Drinks
 description=[h1]HOLY Drinks[/h1]
 description=Made for and together with [url=https://www.twitch.tv/derhauge]derHauge[/url]. Part of the [b]Endstation[/b] mod family, and fully standalone: it works in any game or server, no other mods needed.
@@ -34,7 +35,7 @@ description=[*]Mod: Pudi
 description=[/list]
 description=
 description=[h2]Support me[/h2]
-description=[url=https://ko-fi.com/einfachpudi][img]https://raster.shields.io/badge/Ko--fi-Pudi-FF5E5B.png?style=for-the-badge&logo=ko-fi&logoColor=white[/img][/url]
+description=If you like this mod, you can support me on Ko-fi: [url=https://ko-fi.com/einfachpudi][b]ko-fi.com/einfachpudi[/b][/url]
 description=
 description=[h2]For server admins[/h2]
 description=Mod ID: [b]EndstationHolyDrinks[/b]
