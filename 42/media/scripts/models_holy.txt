@@ -18,10 +18,36 @@ module Base
         }
     }
 
-    model HolyPowder_Ground
+    model HolyPowderIcedTea_Ground
     {
         mesh = WorldItems/HolyPowder,
-        texture = WorldItems/HolyPowder,
+        texture = WorldItems/HolyPowderIcedTea,
+        scale = 0.4,
+        attachment Bip01_Prop2
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 3.6741 -0.0853 -3.1625,
+            scale = 0.825,
+        }
+    }
+
+    model HolyPowderEnergy_Ground
+    {
+        mesh = WorldItems/HolyPowder,
+        texture = WorldItems/HolyPowderEnergy,
+        scale = 0.4,
+        attachment Bip01_Prop2
+        {
+            offset = 0.0 0.0 0.0,
+            rotate = 3.6741 -0.0853 -3.1625,
+            scale = 0.825,
+        }
+    }
+
+    model HolyPowderHydration_Ground
+    {
+        mesh = WorldItems/HolyPowder,
+        texture = WorldItems/HolyPowderHydration,
         scale = 0.4,
         attachment Bip01_Prop2
         {

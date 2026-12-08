@@ -1,17 +1,53 @@
 module HolyMod
 {
-    craftRecipe MixHoly
+    craftRecipe MixHolyIcedTea
     {
-        timedAction = HolyMod_Shake,
+        timedAction = HolyMod_ShakeIcedTea,
         time = 45,
         Tags = InHandCraft;Cooking;CanBeDoneInDark,
         category = Cooking,
-        OnCreate = HolyMod_OnCreate.mixHoly,
+        OnCreate = HolyMod_OnCreate.mixIcedTea,
         inputs
         {
             item 1 [HolyMod.HolyShaker] mode:keep,
             -fluid 0.5 [Water],
-            item 1 [HolyMod.HolyPowder],
+            item 1 [HolyMod.HolyPowderIcedTea],
+        }
+        outputs
+        {
+        }
+    }
+
+    craftRecipe MixHolyEnergy
+    {
+        timedAction = HolyMod_ShakeEnergy,
+        time = 45,
+        Tags = InHandCraft;Cooking;CanBeDoneInDark,
+        category = Cooking,
+        OnCreate = HolyMod_OnCreate.mixEnergy,
+        inputs
+        {
+            item 1 [HolyMod.HolyShaker] mode:keep,
+            -fluid 0.5 [Water],
+            item 1 [HolyMod.HolyPowderEnergy],
+        }
+        outputs
+        {
+        }
+    }
+
+    craftRecipe MixHolyHydration
+    {
+        timedAction = HolyMod_ShakeHydration,
+        time = 45,
+        Tags = InHandCraft;Cooking;CanBeDoneInDark,
+        category = Cooking,
+        OnCreate = HolyMod_OnCreate.mixHydration,
+        inputs
+        {
+            item 1 [HolyMod.HolyShaker] mode:keep,
+            -fluid 0.5 [Water],
+            item 1 [HolyMod.HolyPowderHydration],
         }
         outputs
         {

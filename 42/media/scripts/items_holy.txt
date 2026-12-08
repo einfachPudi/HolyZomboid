@@ -22,16 +22,42 @@ module HolyMod
         }
     }
 
-    item HolyPowder
+    item HolyPowderIcedTea
     {
         DisplayCategory = Food,
         ItemType = base:drainable,
         UseDelta = 0.1,
         UseWhileEquipped = false,
         Weight = 0.5,
-        Icon = HolyPowder,
-        StaticModel = HolyPowder_Ground,
-        WorldStaticModel = HolyPowder_Ground,
+        Icon = HolyPowderIcedTea,
+        StaticModel = HolyPowderIcedTea_Ground,
+        WorldStaticModel = HolyPowderIcedTea_Ground,
+        CantEat = true,
+    }
+
+    item HolyPowderEnergy
+    {
+        DisplayCategory = Food,
+        ItemType = base:drainable,
+        UseDelta = 0.1,
+        UseWhileEquipped = false,
+        Weight = 0.5,
+        Icon = HolyPowderEnergy,
+        StaticModel = HolyPowderEnergy_Ground,
+        WorldStaticModel = HolyPowderEnergy_Ground,
+        CantEat = true,
+    }
+
+    item HolyPowderHydration
+    {
+        DisplayCategory = Food,
+        ItemType = base:drainable,
+        UseDelta = 0.1,
+        UseWhileEquipped = false,
+        Weight = 0.5,
+        Icon = HolyPowderHydration,
+        StaticModel = HolyPowderHydration_Ground,
+        WorldStaticModel = HolyPowderHydration_Ground,
         CantEat = true,
     }
 }

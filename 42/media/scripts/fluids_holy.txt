@@ -1,22 +1,84 @@
 module Base
 {
-    fluid HolyMod_Drink
+    /* Iced Tea: mood drink */
+    fluid HolyMod_IcedTea
     {
-        ColorReference = Grenadine,
-        DisplayName = Fluid_Name_HolyMod_Drink,
+        ColorReference = PaleGreen,
+        DisplayName = Fluid_Name_HolyMod_IcedTea,
         Categories
         {
             Beverage,
         }
         Properties
         {
-            fatigueChange = -1.0,
-            HungerChange = -12.0,
-            StressChange = -20.0,
+            fatigueChange = -2.0,
+            HungerChange = -5.0,
+            StressChange = -30.0,
             ThirstChange = -50.0,
+            UnhappyChange = -40.0,
+            Calories = 20.0,
+            Carbohydrates = 4.0,
+            Lipids = 0.0,
+            Proteins = 0.0,
+        }
+        BlendWhiteList
+        {
+            whitelist = true,
+            categories
+            {
+                Beverage,
+            }
+        }
+    }
+
+    /* Energy: fights fatigue */
+    fluid HolyMod_Energy
+    {
+        ColorReference = Crimson,
+        DisplayName = Fluid_Name_HolyMod_Energy,
+        Categories
+        {
+            Beverage,
+        }
+        Properties
+        {
+            fatigueChange = -15.0,
+            HungerChange = -5.0,
+            StressChange = -10.0,
+            ThirstChange = -40.0,
             UnhappyChange = -10.0,
-            Calories = 400.0,
-            Carbohydrates = 104.0,
+            Calories = 20.0,
+            Carbohydrates = 4.0,
+            Lipids = 0.0,
+            Proteins = 0.0,
+        }
+        BlendWhiteList
+        {
+            whitelist = true,
+            categories
+            {
+                Beverage,
+            }
+        }
+    }
+
+    /* Hydration: quenches thirst */
+    fluid HolyMod_Hydration
+    {
+        ColorReference = LightCoral,
+        DisplayName = Fluid_Name_HolyMod_Hydration,
+        Categories
+        {
+            Beverage,
+        }
+        Properties
+        {
+            HungerChange = -2.0,
+            StressChange = -10.0,
+            ThirstChange = -80.0,
+            UnhappyChange = -5.0,
+            Calories = 20.0,
+            Carbohydrates = 4.0,
             Lipids = 0.0,
             Proteins = 0.0,
         }

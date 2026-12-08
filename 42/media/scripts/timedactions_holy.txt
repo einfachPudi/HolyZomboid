@@ -1,11 +1,29 @@
 module Base
 {
-    timedAction HolyMod_Shake
+    timedAction HolyMod_ShakeIcedTea
     {
         metabolics = StandingAtRest,
         actionAnim = MixFluids,
         sound = HolyMod_Shake,
-        prop1 = Base.HolyPowder_Ground,
+        prop1 = Base.HolyPowderIcedTea_Ground,
+        prop2 = Base.HolyShaker,
+    }
+
+    timedAction HolyMod_ShakeEnergy
+    {
+        metabolics = StandingAtRest,
+        actionAnim = MixFluids,
+        sound = HolyMod_Shake,
+        prop1 = Base.HolyPowderEnergy_Ground,
+        prop2 = Base.HolyShaker,
+    }
+
+    timedAction HolyMod_ShakeHydration
+    {
+        metabolics = StandingAtRest,
+        actionAnim = MixFluids,
+        sound = HolyMod_Shake,
+        prop1 = Base.HolyPowderHydration_Ground,
         prop2 = Base.HolyShaker,
     }
 }

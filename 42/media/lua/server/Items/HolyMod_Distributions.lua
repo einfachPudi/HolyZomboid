@@ -1,27 +1,40 @@
 require "Items/ProceduralDistributions"
 
 -- Loot weights per ProceduralDistributions list.
+-- Powder weights are for all flavours together: each of the three flavours gets a third of them,
+-- so the total amount of powder stays the same and the flavour you find is random.
+local HolyMod_PowderLoot = {
+    -- Kitchen cabinets
+    KitchenBreakfast = 4,
+    KitchenDryFood = 4,
+    KitchenRandom = 2,
+    -- Supermarket
+    GigamartBakingMisc = 10,
+    GigamartBottles = 4,
+    StoreShelfDrinks = 4,
+    StoreShelfCombo = 4,       -- snack shelves: movie rental, candy store, convenience stores, gas stations, many shops
+    GroceryStorageCrate1 = 1,
+    GigamartDryGoods = 4,      -- gigamart, grocery, generalstore
+    StoreShelfSnacks = 4,      -- convenience/corner/zippee stores, gas stations
+    GasStorageCombo = 3,       -- storage rooms of corner/zippee/convenience stores, gas stations
+    -- Theatre / arena snack counter
+    TheatreSnacks = 6,
+    TheatreDrinks = 6,
+    -- Cafe
+    CafeCounterMix = 4,
+}
+
+local HolyMod_PowderFlavours = 3
+
+local HolyMod_PowderLootPerFlavour = {}
+for listName, weight in pairs(HolyMod_PowderLoot) do
+    HolyMod_PowderLootPerFlavour[listName] = weight / HolyMod_PowderFlavours
+end
+
 local HolyMod_Loot = {
-    ["HolyMod.HolyPowder"] = {
-        -- Kitchen cabinets
-        KitchenBreakfast = 4,
-        KitchenDryFood = 4,
-        KitchenRandom = 2,
-        -- Supermarket
-        GigamartBakingMisc = 10,
-        GigamartBottles = 4,
-        StoreShelfDrinks = 4,
-        StoreShelfCombo = 4,       -- snack shelves: movie rental, candy store, convenience stores, gas stations, many shops
-        GroceryStorageCrate1 = 1,
-        GigamartDryGoods = 4,      -- gigamart, grocery, generalstore
-        StoreShelfSnacks = 4,      -- convenience/corner/zippee stores, gas stations
-        GasStorageCombo = 3,       -- storage rooms of corner/zippee/convenience stores, gas stations
-        -- Theatre / arena snack counter
-        TheatreSnacks = 6,
-        TheatreDrinks = 6,
-        -- Cafe
-        CafeCounterMix = 4,
-    },
+    ["HolyMod.HolyPowderIcedTea"] = HolyMod_PowderLootPerFlavour,
+    ["HolyMod.HolyPowderEnergy"] = HolyMod_PowderLootPerFlavour,
+    ["HolyMod.HolyPowderHydration"] = HolyMod_PowderLootPerFlavour,
     ["HolyMod.HolyShaker"] = {
         -- Sports
         GymLockers = 20,
@@ -34,7 +47,7 @@ local HolyMod_Loot = {
         -- Household
         KitchenDishes = 5,
         GigamartHousewares = 5,
-        -- Shops (next to HolyPowder)
+        -- Shops (next to the powders)
         StoreShelfCombo = 3,       -- snack shelves: movie rental, convenience stores, gas stations, ...
         StoreShelfDrinks = 3,      -- drink shelves: convenience/corner/zippee stores, gas stations
         GigamartBottles = 3,       -- gigamart, grocery, generalstore

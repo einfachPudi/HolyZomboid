@@ -1,10 +1,10 @@
 HolyMod_OnCreate = HolyMod_OnCreate or {}
 
--- Fills the shaker with HolyMod_Drink after the recipe removed the water from it.
-function HolyMod_OnCreate.mixHoly(craftRecipeData, character)
-    local fluid = Fluid.Get("HolyMod_Drink")
+-- Fills the shaker with the given fluid after the recipe removed the water from it.
+local function fillShaker(craftRecipeData, fluidName)
+    local fluid = Fluid.Get(fluidName)
     if not fluid then
-        print("HolyMod: fluid HolyMod_Drink not found")
+        print("HolyMod: fluid " .. fluidName .. " not found")
         return
     end
 
@@ -18,4 +18,16 @@ function HolyMod_OnCreate.mixHoly(craftRecipeData, character)
             return
         end
     end
+end
+
+function HolyMod_OnCreate.mixIcedTea(craftRecipeData, character)
+    fillShaker(craftRecipeData, "HolyMod_IcedTea")
+end
+
+function HolyMod_OnCreate.mixEnergy(craftRecipeData, character)
+    fillShaker(craftRecipeData, "HolyMod_Energy")
+end
+
+function HolyMod_OnCreate.mixHydration(craftRecipeData, character)
+    fillShaker(craftRecipeData, "HolyMod_Hydration")
 end
