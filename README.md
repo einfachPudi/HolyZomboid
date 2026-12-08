@@ -2,7 +2,7 @@
 
 A Project Zomboid (Build 42) mod that adds HOLY drink powder and the HOLY shaker as lootable items.
 
-> **Commissioned work for HOLY.** The HOLY name, logo and graphics are used with HOLY's permission and remain HOLY's property. See [NOTICE.md](NOTICE.md).
+> **Commissioned work for creator [derHauge](https://www.twitch.tv/derhauge), with explicit permission by HOLY.** The HOLY name, logo and graphics remain HOLY's property. See [NOTICE.md](NOTICE.md).
 
 ## Features
 
@@ -31,6 +31,6 @@ Copy the repository folder into your Project Zomboid mods folder (`~/Zomboid/mod
 
 ## Brand notice
 
-This mod is a commissioned work. All HOLY brand assets (name, logo, textures, models, poster) belong to HOLY and are used with permission. You may not reuse them outside this mod.
+This mod is a commissioned work for creator [derHauge](https://www.twitch.tv/derhauge), with explicit permission by HOLY. All HOLY brand assets (name, logo, textures, models, poster) belong to HOLY and are used with permission. You may not reuse them outside this mod.
 
 The shake sound (`HolyShake.ogg`) was made by the mod author and is free to use. Details are in [NOTICE.md](NOTICE.md).

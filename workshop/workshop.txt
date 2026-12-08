@@ -40,6 +40,6 @@ description=[h2]For server admins[/h2]
 description=Mod ID: [b]EndstationHolyDrinks[/b]
 description=
 description=[h2]Brand notice[/h2]
-description=This mod is a commissioned work for HOLY. The HOLY name, logo and graphics are used with HOLY's permission and remain HOLY's property. They may not be reused outside this mod.
+description=This mod is a commissioned work for creator [url=https://www.twitch.tv/derhauge]derHauge[/url], with explicit permission by HOLY. The HOLY name, logo and graphics remain HOLY's property. They may not be reused outside this mod.
 tags=Build 42;Food;Items
 visibility=friendsOnly
