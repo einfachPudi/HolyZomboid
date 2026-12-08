@@ -4,17 +4,19 @@ module Base
     {
         mesh = WorldItems/HolyShaker,
         texture = WorldItems/HolyShaker,
-        scale = 0.4,
+        scale = 0.0045,
+        rotate = -2.7408 26.4308 33.5362,
         attachment Bip01_Prop1
         {
             offset = 0.0296 -0.0095 -0.0088,
             rotate = -2.7408 26.4308 33.5362,
+            scale = 0.825,
         }
         attachment Bip01_Prop2
         {
             offset = 0.0038 -0.0087 0.0043,
             rotate = -0.6276 -24.7235 3.8283,
-            scale = 0.8247,
+            scale = 0.825,
         }
     }
 
@@ -22,7 +24,7 @@ module Base
     {
         mesh = WorldItems/HolyPowder,
         texture = WorldItems/HolyPowderIcedTea,
-        scale = 0.4,
+        scale = 0.0045,
         attachment Bip01_Prop2
         {
             offset = 0.0 0.0 0.0,
@@ -35,7 +37,7 @@ module Base
     {
         mesh = WorldItems/HolyPowder,
         texture = WorldItems/HolyPowderEnergy,
-        scale = 0.4,
+        scale = 0.0045,
         attachment Bip01_Prop2
         {
             offset = 0.0 0.0 0.0,
@@ -48,7 +50,7 @@ module Base
     {
         mesh = WorldItems/HolyPowder,
         texture = WorldItems/HolyPowderHydration,
-        scale = 0.4,
+        scale = 0.0045,
         attachment Bip01_Prop2
         {
             offset = 0.0 0.0 0.0,

@@ -3,7 +3,7 @@ module Base
     /* Iced Tea: mood drink */
     fluid HolyMod_IcedTea
     {
-        ColorReference = PaleGreen,
+        ColorReference = LimeGreen,
         DisplayName = Fluid_Name_HolyMod_IcedTea,
         Categories
         {
@@ -65,7 +65,7 @@ module Base
     /* Hydration: quenches thirst */
     fluid HolyMod_Hydration
     {
-        ColorReference = LightCoral,
+        ColorReference = DeepSkyBlue,
         DisplayName = Fluid_Name_HolyMod_Hydration,
         Categories
         {
