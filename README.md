@@ -1,6 +1,8 @@
-# HolyZomboid
+# HOLY Drinks
 
-A Project Zomboid (Build 42) mod that adds HOLY drink powder and the HOLY shaker as lootable items.
+A Project Zomboid (Build 42) mod that adds three HOLY drink powders (Iced Tea, Energy, Hydration) and the HOLY shaker as lootable items.
+
+Made for and together with [derHauge](https://www.twitch.tv/derhauge). Part of the **Endstation** mod family and fully standalone: it works in any game or server, no other mods needed.
 
 > **Commissioned work for creator [derHauge](https://www.twitch.tv/derhauge), with explicit permission by HOLY.** The HOLY name, logo and graphics remain HOLY's property. See [NOTICE.md](NOTICE.md).
 
@@ -23,11 +25,13 @@ A Project Zomboid (Build 42) mod that adds HOLY drink powder and the HOLY shaker
 
 The loot tables are defined in [`42/media/lua/server/Items/EndstationHolyDrinks_Distributions.lua`](42/media/lua/server/Items/EndstationHolyDrinks_Distributions.lua).
 
-## Manual installation
+## Installation
 
-The mod will be available on the Steam Workshop soon. Until then:
+**Steam Workshop:** subscribe to **HOLY Drinks** in the Project Zomboid Workshop. Then enable it in the mod list.
 
-Copy the repository folder into your Project Zomboid mods folder (`~/Zomboid/mods/`). Then enable **HOLY Drinks** in the mod list.
+**Manual:** copy the folders `42/` and `common/` into `~/Zomboid/mods/EndstationHolyDrinks/`. Then enable **HOLY Drinks** in the mod list.
+
+**Servers:** the mod ID is `EndstationHolyDrinks`.
 
 ## Brand notice
 
