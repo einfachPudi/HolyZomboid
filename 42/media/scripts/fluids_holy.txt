@@ -1,10 +1,10 @@
 module Base
 {
     /* Iced Tea: mood drink */
-    fluid HolyMod_IcedTea
+    fluid EndstationHolyDrinks_IcedTea
     {
         ColorReference = LimeGreen,
-        DisplayName = Fluid_Name_HolyMod_IcedTea,
+        DisplayName = Fluid_Name_EndstationHolyDrinks_IcedTea,
         Categories
         {
             Beverage,
@@ -32,10 +32,10 @@ module Base
     }
 
     /* Energy: fights fatigue */
-    fluid HolyMod_Energy
+    fluid EndstationHolyDrinks_Energy
     {
         ColorReference = Crimson,
-        DisplayName = Fluid_Name_HolyMod_Energy,
+        DisplayName = Fluid_Name_EndstationHolyDrinks_Energy,
         Categories
         {
             Beverage,
@@ -63,10 +63,10 @@ module Base
     }
 
     /* Hydration: quenches thirst */
-    fluid HolyMod_Hydration
+    fluid EndstationHolyDrinks_Hydration
     {
         ColorReference = DeepSkyBlue,
-        DisplayName = Fluid_Name_HolyMod_Hydration,
+        DisplayName = Fluid_Name_EndstationHolyDrinks_Hydration,
         Categories
         {
             Beverage,

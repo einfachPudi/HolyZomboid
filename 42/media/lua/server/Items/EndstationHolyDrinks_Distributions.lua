@@ -3,7 +3,7 @@ require "Items/ProceduralDistributions"
 -- Loot weights per ProceduralDistributions list.
 -- Powder weights are for all flavours together: each of the three flavours gets a third of them,
 -- so the total amount of powder stays the same and the flavour you find is random.
-local HolyMod_PowderLoot = {
+local EndstationHolyDrinks_PowderLoot = {
     -- Kitchen cabinets
     KitchenBreakfast = 4,
     KitchenDryFood = 4,
@@ -24,18 +24,18 @@ local HolyMod_PowderLoot = {
     CafeCounterMix = 4,
 }
 
-local HolyMod_PowderFlavours = 3
+local EndstationHolyDrinks_PowderFlavours = 3
 
-local HolyMod_PowderLootPerFlavour = {}
-for listName, weight in pairs(HolyMod_PowderLoot) do
-    HolyMod_PowderLootPerFlavour[listName] = weight / HolyMod_PowderFlavours
+local EndstationHolyDrinks_PowderLootPerFlavour = {}
+for listName, weight in pairs(EndstationHolyDrinks_PowderLoot) do
+    EndstationHolyDrinks_PowderLootPerFlavour[listName] = weight / EndstationHolyDrinks_PowderFlavours
 end
 
-local HolyMod_Loot = {
-    ["HolyMod.HolyPowderIcedTea"] = HolyMod_PowderLootPerFlavour,
-    ["HolyMod.HolyPowderEnergy"] = HolyMod_PowderLootPerFlavour,
-    ["HolyMod.HolyPowderHydration"] = HolyMod_PowderLootPerFlavour,
-    ["HolyMod.HolyShaker"] = {
+local EndstationHolyDrinks_Loot = {
+    ["EndstationHolyDrinks.HolyPowderIcedTea"] = EndstationHolyDrinks_PowderLootPerFlavour,
+    ["EndstationHolyDrinks.HolyPowderEnergy"] = EndstationHolyDrinks_PowderLootPerFlavour,
+    ["EndstationHolyDrinks.HolyPowderHydration"] = EndstationHolyDrinks_PowderLootPerFlavour,
+    ["EndstationHolyDrinks.HolyShaker"] = {
         -- Sports
         GymLockers = 20,
         PoolLockers = 20,
@@ -56,14 +56,14 @@ local HolyMod_Loot = {
 }
 
 local function addLoot()
-    for item, lists in pairs(HolyMod_Loot) do
+    for item, lists in pairs(EndstationHolyDrinks_Loot) do
         for listName, weight in pairs(lists) do
             local dist = ProceduralDistributions.list[listName]
             if dist and dist.items then
                 table.insert(dist.items, item)
                 table.insert(dist.items, weight)
             else
-                print("HolyMod: distribution list not found: " .. listName)
+                print("EndstationHolyDrinks: distribution list not found: " .. listName)
             end
         end
     end

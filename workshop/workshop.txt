@@ -1,0 +1,45 @@
+version=1
+title=HOLY Drinks
+description=[h1]HOLY Drinks[/h1]
+description=Made for and together with [url=https://www.twitch.tv/derhauge]derHauge[/url]. Part of the [b]Endstation[/b] mod family, and fully standalone: it works in any game or server, no other mods needed.
+description=
+description=Find HOLY drink powder in the apocalypse, shake it up in the HOLY shaker and stay hydrated, focused and in a good mood.
+description=
+description=[h2]Features[/h2]
+description=[list]
+description=[*][b]HOLY Shaker[/b]: a 0.5 L shaker. Fill it with water from taps, lakes and dispensers.
+description=[*][b]Three HOLY powders[/b], 10 servings per tin:
+description=[list]
+description=[*][b]Iced Tea[/b] (Apple x Green Tea): lowers stress and unhappiness.
+description=[*][b]Energy[/b] (Raspberry Raptor): fights fatigue, stronger than coffee.
+description=[*][b]Hydration[/b] (White Peach): quenches thirst much better than water.
+description=[/list]
+description=[*][b]Mix recipes[/b] for every flavour. They work in the dark and come with their own shake sound.
+description=[*]Loot in kitchens, supermarkets, convenience stores, gas stations, cafés, theatres, gyms, pools and sports stores.
+description=[*]English and German translation.
+description=[/list]
+description=
+description=[h2]Deutsch[/h2]
+description=Finde HOLY Trinkpulver in der Apokalypse, schüttel es im HOLY Shaker auf und bleib hydriert, wach und gut gelaunt.
+description=[list]
+description=[*][b]HOLY Shaker[/b]: 0,5 L, befüllbar an Wasserhähnen, Seen und Spendern.
+description=[*][b]Iced Tea[/b] gegen Stress und schlechte Laune, [b]Energy[/b] gegen Müdigkeit, [b]Hydration[/b] gegen Durst.
+description=[*]Eigenes Rezept für jede Sorte, funktioniert auch im Dunkeln.
+description=[/list]
+description=
+description=[h2]Credits[/h2]
+description=[list]
+description=[*]Co-creator: [url=https://www.twitch.tv/derhauge]derHauge[/url] on Twitch
+description=[*]Mod: Pudi
+description=[/list]
+description=
+description=[h2]Support me[/h2]
+description=[url=https://ko-fi.com/einfachpudi][img]https://raster.shields.io/badge/Ko--fi-Pudi-FF5E5B.png?style=for-the-badge&logo=ko-fi&logoColor=white[/img][/url]
+description=
+description=[h2]For server admins[/h2]
+description=Mod ID: [b]EndstationHolyDrinks[/b]
+description=
+description=[h2]Brand notice[/h2]
+description=This mod is a commissioned work for HOLY. The HOLY name, logo and graphics are used with HOLY's permission and remain HOLY's property. They may not be reused outside this mod.
+tags=Build 42;Food;Items
+visibility=friendsOnly

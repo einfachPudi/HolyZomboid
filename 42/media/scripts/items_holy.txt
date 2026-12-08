@@ -1,4 +1,4 @@
-module HolyMod
+module EndstationHolyDrinks
 {
     item HolyShaker
     {

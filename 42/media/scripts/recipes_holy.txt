@@ -1,17 +1,17 @@
-module HolyMod
+module EndstationHolyDrinks
 {
     craftRecipe MixHolyIcedTea
     {
-        timedAction = HolyMod_ShakeIcedTea,
+        timedAction = EndstationHolyDrinks_ShakeIcedTea,
         time = 45,
         Tags = InHandCraft;Cooking;CanBeDoneInDark,
         category = Cooking,
-        OnCreate = HolyMod_OnCreate.mixIcedTea,
+        OnCreate = EndstationHolyDrinks_OnCreate.mixIcedTea,
         inputs
         {
-            item 1 [HolyMod.HolyShaker] mode:keep,
+            item 1 [EndstationHolyDrinks.HolyShaker] mode:keep,
             -fluid 0.5 [Water],
-            item 1 [HolyMod.HolyPowderIcedTea],
+            item 1 [EndstationHolyDrinks.HolyPowderIcedTea],
         }
         outputs
         {
@@ -20,16 +20,16 @@ module HolyMod
 
     craftRecipe MixHolyEnergy
     {
-        timedAction = HolyMod_ShakeEnergy,
+        timedAction = EndstationHolyDrinks_ShakeEnergy,
         time = 45,
         Tags = InHandCraft;Cooking;CanBeDoneInDark,
         category = Cooking,
-        OnCreate = HolyMod_OnCreate.mixEnergy,
+        OnCreate = EndstationHolyDrinks_OnCreate.mixEnergy,
         inputs
         {
-            item 1 [HolyMod.HolyShaker] mode:keep,
+            item 1 [EndstationHolyDrinks.HolyShaker] mode:keep,
             -fluid 0.5 [Water],
-            item 1 [HolyMod.HolyPowderEnergy],
+            item 1 [EndstationHolyDrinks.HolyPowderEnergy],
         }
         outputs
         {
@@ -38,16 +38,16 @@ module HolyMod
 
     craftRecipe MixHolyHydration
     {
-        timedAction = HolyMod_ShakeHydration,
+        timedAction = EndstationHolyDrinks_ShakeHydration,
         time = 45,
         Tags = InHandCraft;Cooking;CanBeDoneInDark,
         category = Cooking,
-        OnCreate = HolyMod_OnCreate.mixHydration,
+        OnCreate = EndstationHolyDrinks_OnCreate.mixHydration,
         inputs
         {
-            item 1 [HolyMod.HolyShaker] mode:keep,
+            item 1 [EndstationHolyDrinks.HolyShaker] mode:keep,
             -fluid 0.5 [Water],
-            item 1 [HolyMod.HolyPowderHydration],
+            item 1 [EndstationHolyDrinks.HolyPowderHydration],
         }
         outputs
         {

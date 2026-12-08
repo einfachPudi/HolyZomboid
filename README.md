@@ -21,13 +21,13 @@ A Project Zomboid (Build 42) mod that adds HOLY drink powder and the HOLY shaker
 | Holy powders (all three flavours) | Kitchens, cafés, supermarkets (Gigamart, grocery, general store), convenience/corner stores, Zippee Market, gas stations and their storage rooms, movie rental, theatre snack counter |
 | Holy Shaker | Gyms, pools, changing rooms, sports stores, kitchen and houseware shelves, supermarkets, convenience stores, gas stations and their storage rooms, movie rental |
 
-The loot tables are defined in [`42/media/lua/server/Items/HolyMod_Distributions.lua`](42/media/lua/server/Items/HolyMod_Distributions.lua).
+The loot tables are defined in [`42/media/lua/server/Items/EndstationHolyDrinks_Distributions.lua`](42/media/lua/server/Items/EndstationHolyDrinks_Distributions.lua).
 
 ## Manual installation
 
 The mod will be available on the Steam Workshop soon. Until then:
 
-Copy the repository folder into your Project Zomboid mods folder (`~/Zomboid/mods/`). Then enable **Holy Mod** in the mod list.
+Copy the repository folder into your Project Zomboid mods folder (`~/Zomboid/mods/`). Then enable **HOLY Drinks** in the mod list.
 
 ## Brand notice
 
